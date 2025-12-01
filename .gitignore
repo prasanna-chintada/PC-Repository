@@ -1,0 +1,9 @@
+env/
+logs/
+private/files/
+public/files/
+assets/
+*.pyc
+__pycache__/
+site_config.json
+common_site_config.json
